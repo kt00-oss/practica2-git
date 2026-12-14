@@ -1,5 +1,7 @@
 # GitLab
 
-GitLab és una plataforma DevOps que permet gestionar projectes de programari, repositoris Git i processos d'integració i desplegament continu.
+GitLab és una plataforma basada en Git que permet gestionar repositoris de codi i treballar en equip.
 
-També facilita la col·laboració entre equips de desenvolupament.
+Ofereix eines per controlar versions, gestionar branques, revisar canvis i automatitzar processos de desenvolupament.
+
+Web oficial: https://about.gitlab.com/
